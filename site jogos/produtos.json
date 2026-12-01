@@ -1,0 +1,209 @@
+[
+  {
+    "id": 1,
+    "nome": "Console PlayStation 5 Slim 1TB",
+    "categoria": "Consoles",
+    "preco": 3799.90,
+    "emEstoque": true,
+    "descricao": "Versão mais fina e leve do console de nova geração da Sony. Equipado com SSD ultrarrápido de 1TB para carregamentos quase instantâneos, suporte a Ray Tracing, resolução 4K a até 120fps e áudio 3D Tempest imersivo.",
+    "imagem": "https://horizonplay.fbitsstatic.net/img/p/sony-playstation-5-slim-edicao-digital-825gb-ssd-4k-wi-fi-6-cfi-2115b-branco-233953/430750-2.jpg?w=670&h=670&v=202608250243"
+  },
+  {
+    "id": 2,
+    "nome": "Controle Sem Fio DualSense Midnight Black",
+    "categoria": "Acessórios",
+    "preco": 449.90,
+    "emEstoque": true,
+    "descricao": "Controle oficial do PlayStation 5 em acabamento preto fosco inspirado no espaço sideral. Conta com resposta tátil avançada, gatilhos adaptáveis que simulam tensão e recuo, microfone embutido e bateria recarregável via USB-C.",
+    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1008213/xlarge/Controle-Sony-Dualsense-Playstation-5-Sem-Fio-Midnight-Black-Ps5_1793996615.jpg"
+  },
+  {
+    "id": 3,
+    "nome": "Elden Ring: Shadow of the Erdtree Edition",
+    "categoria": "Jogos",
+    "preco": 299.90,
+    "emEstoque": true,
+    "descricao": "Edição definitiva do vencedor de Jogo do Ano criado por Hidetaka Miyazaki e George R. R. Martin. Inclui o jogo base nas Terras Intermédias e a expansão Shadow of the Erdtree, seguindo os passos de Miquella na sombria Terra das Sombras.",
+    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/596866/xlarge/Elden-Ring-Shadow-Of-The-Erdtree-PS5-BR-M-dia-F-sica_1775493374.jpg"
+  },
+  {
+    "id": 4,
+    "nome": "Nintendo Switch OLED 64GB",
+    "categoria": "Consoles",
+    "preco": 2199.00,
+    "emEstoque": true,
+    "descricao": "Console híbrido da Nintendo com tela OLED vibrante de 7 polegadas e bordas finas, suporte traseiro amplo e ajustável para modo semiportátil, áudio aprimorado, 64GB de armazenamento interno e base com porta LAN integrada.",
+    "imagem": "https://americanas.vtexassets.com/arquivos/ids/37018445-768-auto/image-a7b7b7287db94f45a510d2bb5e66ef3d.webp?v=638997075631200000&quality=9"
+  },
+  {
+    "id": 5,
+    "nome": "The Legend of Zelda: Tears of the Kingdom",
+    "categoria": "Jogos",
+    "preco": 349.00,
+    "emEstoque": true,
+    "descricao": "Acompanhe Link em uma jornada épica pelos céus e profundezas de Hyrule para resgatar a Princesa Zelda e deter o despertar de Ganondorf, usando os poderes ancestrais de Ultrahand e Fuse para criar veículos e armas.",
+    "imagem": "https://m.media-amazon.com/images/I/618GR0WMoQL.jpg"
+  },
+  {
+    "id": 6,
+    "nome": "Headset Gamer Sem Fio 7.1 Surround",
+    "categoria": "Acessórios",
+    "preco": 589.50,
+    "emEstoque": true,
+    "descricao": "Headset gamer com som surround virtual 7.1 de alta precisão para localizar passos e disparos com clareza. Possui almofadas respiráveis em espuma viscoelástica, microfone removível com cancelamento de ruído e conexão wireless de baixa latência.",
+    "imagem": "https://fujiokadistribuidor.vteximg.com.br/arquivos/ids/178444"
+  },
+  {
+    "id": 7,
+    "nome": "Volante Force Feedback G29 com Pedais",
+    "categoria": "Acessórios",
+    "preco": 1899.90,
+    "emEstoque": false,
+    "descricao": "Volante de corrida profissional com motores duplos de Force Feedback que reproduzem cada curva, derrapagem e irregularidade da pista. Revestido em couro costurado à mão, rotação de 900 graus e conjunto de 3 pedais em aço inoxidável.",
+    "imagem": "https://m.media-amazon.com/images/I/61wBV8pnsFL.jpg"
+  },
+  {
+    "id": 8,
+    "nome": "Cyberpunk 2077: Ultimate Edition",
+    "categoria": "Jogos",
+    "preco": 249.90,
+    "emEstoque": true,
+    "descricao": "Assuma o papel de V, um mercenário cibernético lutando pela sobrevivência na perigosa megalópole de Night City ao lado do rebelde Johnny Silverhand. Inclui o jogo base completo e a expansão de espionagem Phantom Liberty.",
+    "imagem": "https://m.media-amazon.com/images/I/810iVtG1iuL.jpg"
+  },
+  {
+    "id": 9,
+    "nome": "Estátua Ichigo Kurosaki Hollow Vasto Lord - Bleach",
+    "categoria": "Colecionáveis",
+    "preco": 569.95,
+    "emEstoque": true,
+    "descricao": "Personagem: Ichigo Kurosaki (Bleach) em sua forma mais selvagem e devastadora, o Hollow Vasto Lorde, despertada durante a batalha contra Ulquiorra em Hueco Mundo. Estátua colecionável com máscara Hollow com chifres, pelagem esculpida e Zanpakuto em pose de ataque.",
+    "imagem": "https://images.tcdn.com.br/img/img_prod/460977/estatua_ichigo_kurosaki_hollow_vasto_lord_bleach_anime_manga_mkp_110497_1_38432b127226517db8cfaf1d66f22a8a.jpg"
+  },
+  {
+    "id": 10,
+    "nome": "Estátua Changli - Wuthering Waves",
+    "categoria": "Colecionáveis",
+    "preco": 649.90,
+    "emEstoque": true,
+    "descricao": "Personagem: Changli, Conselheira da Magistrada de Jinzhou em Wuthering Waves, mestra estrategista que manipula chamas carmesins e penas ardentes com elegância letal. Figure oficial com pintura perolizada, efeitos translúcidos de fogo e base temática.",
+    "imagem": "https://anime-mura.berlin/cdn/shop/files/1jpg-448468.jpg?v=1771860090"
+  },
+  {
+    "id": 11,
+    "nome": "Estátua Logan - X-Men BDS Art Scale 1/10 (Iron Studios)",
+    "categoria": "Colecionáveis",
+    "preco": 999.90,
+    "emEstoque": true,
+    "descricao": "Personagem: James 'Logan' Howlett, o Wolverine dos X-Men, mutante com fator de cura acelerado, sentidos aguçados e esqueleto revestido de Adamantium indestrutível. Estátua oficial Iron Studios escala 1/10 pintada à mão sobre base diorama.",
+    "imagem": "https://storage.geralgeek.com.br/images/venda/Logan-X-Men-Iron-Studios-Wolverine-643f588e16f28.jpg"
+  },
+  {
+    "id": 12,
+    "nome": "Figure Cartethyia 1/6 Scale - Wuthering Waves",
+    "categoria": "Colecionáveis",
+    "preco": 899.90,
+    "emEstoque": true,
+    "descricao": "Personagem: Cartethyia, a enigmática Ressonadora ligada às lendas de Rinascita e à Sentinela Imperator em Wuthering Waves. Estátua em escala 1/6 com acabamento premium em PVC e ABS, detalhes delicados no traje e base de exposição.",
+    "imagem": "https://comic-concepts.com/wp-content/uploads/2026/10/916245-09.jpg"
+  },
+  {
+    "id": 13,
+    "nome": "Estátua Motoqueiro Fantasma (Ghost Rider)",
+    "categoria": "Colecionáveis",
+    "preco": 789.90,
+    "emEstoque": true,
+    "descricao": "Personagem: Johnny Blaze, o Espírito da Vingança da Marvel, motociclista amaldiçoado por Zarathos que pune os culpados com o Olhar da Penitência e correntes em chamas. Estátua com efeitos translúcidos de fogo infernal e jaqueta texturizada.",
+    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lz-mnsvfmmdvrwhf8"
+  },
+  {
+    "id": 14,
+    "nome": "Kurosaki Ichigo Bleach - Garage Kit 24cm",
+    "categoria": "Colecionáveis",
+    "preco": 489.90,
+    "emEstoque": true,
+    "descricao": "Personagem: Ichigo Kurosaki, o Shinigami Substituto protetor da cidade de Karakura que domina o poder híbrido de Shinigami, Hollow e Quincy. Modelo colecionável de 24cm inspirado na Guerra Sangrenta dos Mil Anos com base de reiatsu.",
+    "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj4sem3z4i6aa8"
+  },
+  {
+    "id": 15,
+    "nome": "Leon S. Kennedy - Resident Evil Action Figure Nine Dragons",
+    "categoria": "Colecionáveis",
+    "preco": 725.00,
+    "emEstoque": true,
+    "descricao": "Personagem: Leon Scott Kennedy, agente especial do governo dos EUA e sobrevivente do incidente de Raccoon City, enviado à Europa para resgatar a filha do presidente em Resident Evil 4. Figure detalhada com jaqueta clássica, escopeta, pistola e base com motosserra.",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_734652-MLB107740380523_022026-O.webp"
+  },
+  {
+    "id": 16,
+    "nome": "VINLAND SAGA Thorfinn Karlsefni 1/4 modelo de arte limitada H50cm",
+    "categoria": "Colecionáveis",
+    "preco": 727.19,
+    "emEstoque": true,
+    "descricao": "Personagem: Thorfinn Karlsefni, protagonista de Vinland Saga, guerreiro viking habilidoso criado nos campos de batalha que busca redenção e uma terra pacífica sem guerras ou escravidão. Estátua imponente em escala 1/4 com 50cm de altura em edição limitada.",
+    "imagem": "https://i.ebayimg.com/images/g/BJIAAeSwbtRoAhIq/s-l1600.webp"
+  },
+  {
+    "id": 17,
+    "nome": "Estátua Guts Berserker Armor - Berserk Pop Up Parade L",
+    "categoria": "Colecionáveis",
+    "preco": 689.90,
+    "emEstoque": true,
+    "descricao": "Personagem: Guts, o Espadachim Negro de Berserk, mercenário implacável marcado pelo Estigma do Sacrifício que empunha a gigantesca espada Dragon Slayer enquanto luta para controlar a fúria da Armadura Berserker. Figure linha Pop Up Parade L.",
+    "imagem": "https://cdn.awsli.com.br/800x800/2054/2054144/produto/258158189/imagem_2024-03-07_110428785-xrll6lv375.png"
+  },
+  {
+    "id": 18,
+    "nome": "Hiyuki - Wuthering Waves Resin Statue",
+    "categoria": "Colecionáveis",
+    "preco": 549.90,
+    "emEstoque": true,
+    "descricao": "Personagem: Hiyuki, Ressonadora de Wuthering Waves com visual tradicional branco e carmesim e lâmina espiritual. Estátua colecionável em resina com detalhes delicados nas vestes, cabelo prateado esvoaçante e base escultural de ondas e cristais de gelo.",
+    "imagem": "https://ueeshop.ly200-cdn.com/u_file/UPBB/UPBB456/2605/08/products/61f57ee3-8b29-4255-8db5-d176f50e260d.jpeg?x-oss-process=image/format,webp/quality,q_100/resize,m_lfit,h_1000,w_1000"
+  },
+  {
+    "id": 19,
+    "nome": "PC Gamer Aquário Branco Intel Core i9 14900KF, RTX 5080, 64GB DDR5, NVMe 2TB",
+    "categoria": "Consoles",
+    "preco": 33000.00,
+    "emEstoque": true,
+    "descricao": "Máquina entusiasta montada em gabinete aquário branco com vidro panorâmico e Water Cooler ARGB. Equipado com processador Intel Core i9-14900KF de 24 núcleos, placa de vídeo NVIDIA GeForce RTX 5080, 64GB de memória DDR5 e SSD NVMe de 2TB.",
+    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/796623/xlarge/PC-Gamer-Aqu-rio-Branco-Intel-Core-i9-14900KF-RTX-5080-64gb-Ddr5-Nvme-2TB-Water-Cooler-W11-Kalango-Games_1775947713.jpg"
+  },
+  {
+    "id": 20,
+    "nome": "Console Xbox Series X 1TB Preto",
+    "categoria": "Consoles",
+    "preco": 4399.90,
+    "emEstoque": true,
+    "descricao": "Console de nova geração da Microsoft com 12 teraflops de potência gráfica, arquitetura Xbox Velocity com SSD personalizado de 1TB, jogos em 4K nativo a até 120fps, Dolby Vision e recurso Quick Resume para alternar entre vários títulos.",
+    "imagem": "https://m.media-amazon.com/images/I/516pVDAQMnL.jpg"
+  },
+  {
+    "id": 21,
+    "nome": "Pragmata - PS5",
+    "categoria": "Jogos",
+    "preco": 349.90,
+    "emEstoque": true,
+    "descricao": "Aventura de ação e ficção científica da Capcom ambientada em uma estação lunar distópica. Acompanhe um astronauta equipado com traje avançado e a misteriosa garota androide Diana enquanto sobrevivem a ameaças mecânicas.",
+    "imagem": "https://m.media-amazon.com/images/I/81eotY3oMiL.jpg"
+  },
+  {
+    "id": 22,
+    "nome": "Resident Evil Requiem - PS5",
+    "categoria": "Jogos",
+    "preco": 379.90,
+    "emEstoque": true,
+    "descricao": "Novo capítulo principal de survival horror da Capcom que retorna às ruínas sombrias de Raccoon City e da delegacia R.P.D., combinando terror psicológico intenso, investigação e combate estratégico.",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTikfwqwOWpOkIvT-q-S3YnsKxChiggZKR-ekbeDxklRQ&s=10"
+  },
+  {
+    "id": 23,
+    "nome": "Grand Theft Auto VI (GTA 6) - PS5",
+    "categoria": "Jogos",
+    "preco": 449.90,
+    "emEstoque": true,
+    "descricao": "Retorne ao estado ensolarado de Leonida e às ruas vibrantes de Vice City no maior e mais imersivo mundo aberto da Rockstar Games, acompanhando a história da dupla fora da lei Lucia e Jason.",
+    "imagem": "https://images.kabum.com.br/produtos/fotos/1051619/jogo-gta-vi-6-ps5_1782389703_gg.jpg"
+  }
+]
